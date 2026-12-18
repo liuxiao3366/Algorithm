@@ -1,0 +1,25 @@
+# C/C++ 编译产物
+*.exe
+*.out
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dll
+*.dylib
+*.pdb
+*.ilk
+*.pch
+
+# 构建目录
+build/
+cmake-build-*/
+
+# 编辑器临时文件及系统文件
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini

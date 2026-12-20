@@ -1,7 +1,7 @@
-# 0049 字母异位词分组
+# 0128 最长连续序列
 
 - 状态：待完成
-- 代码：[solution.cpp](solution.cpp)
+- 代码：[03-0128-LongestConsecutive.cpp](03-0128-LongestConsecutive.cpp)
 - 视频：待补充
 
 ## 解题思路
@@ -17,4 +17,4 @@
 
 待补充。
 
-[返回 Hot 100 题单](../README.md)
+[返回 Hot 100 题单](README.md)
